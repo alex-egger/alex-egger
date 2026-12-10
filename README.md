@@ -1,12 +1,3 @@
-<!--
-  The README for the GitHub profile: github.com/alex-egger, the repository named after the
-  account. This file is that repository's README.md, so what is below is what the profile page
-  shows. Nothing here is deployed with the site.
-
-  The figures are the ones the site publishes, counted in the repositories. When a repository
-  moves, this file and the site have to move with it.
--->
-
 # Alexander Egger
 
 AI / agent engineer in Kansas City. I build the parts of AI systems that have to survive real

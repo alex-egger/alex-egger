@@ -14,6 +14,26 @@ wrong: a model that won't stop, a job that hangs, a page that costs a dollar.
 manufacturing and banking are where I'd most like to be, and I'm open to agentic work anywhere.
 U.S. citizen, eligible for a DoD security clearance.
 
+**About these repositories.** The account is new; the work isn't. I started refinery in
+mid-September, after iterating on prototypes since July, and kept it private until it was usable.
+The first commit is that code arriving, and everything after it is the work since I opened it up.
+The other repositories went the same way, and the earlier work was the company's or private, so
+none of it is here.
+
+refinery, lembas and istari were all built with AI assistance, and I still write code in each by
+hand, less and less of it as the models get better. Pure vibe coding costs problem-solving capacity
+and coding ability.
+[A randomized trial of developers learning a new library](https://arxiv.org/abs/2601.20245) found
+that AI use impaired their conceptual understanding, code reading and debugging, and that the ones
+who delegated the whole task gained some speed and lost the learning.
+I would rather keep my skills and judgement sharp.
+
+What I do is the part around the model: which tools exist, what each one is allowed to do, what a
+program has to check instead of a model's word, and what happens when a run goes wrong. The design
+is in
+[docs/ARCHITECTURE.md](https://github.com/alex-egger/refinery/blob/main/docs/ARCHITECTURE.md), and
+what still fails open is listed in refinery's README.
+
 ## Repositories
 
 - **[refinery](https://github.com/alex-egger/refinery)**: a coding agent for your own machine, in
